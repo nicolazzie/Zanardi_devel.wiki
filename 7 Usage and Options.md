@@ -129,7 +129,7 @@ List of currently available options
 
  - **SOFTWARE USED:**
 
-   PLINK v1.9 (Chang et al., 2015)
+   PLINK v1.9 (Chang et al., 2015); 
    R (with ggplot2 package installed)
 
  - **PARAMETER FILE OPTIONS:**
@@ -158,7 +158,7 @@ List of currently available options
 
  - **SOFTWARE USED:**
 
-   PLINK v1.9 (Chang et al., 2015)
+   PLINK v1.9 (Chang et al., 2015);
    Own code for pedigree check.
 
  - **PARAMETER FILE OPTIONS:**
@@ -212,7 +212,7 @@ List of currently available options
 
  - **SOFTWARE USED:**
 
-   FCgene (Roshyara and Scholz, 2014)
+   FCgene (Roshyara and Scholz, 2014);
    Beagle v.3 (Browning and Browning, 2007)
 
  - **PARAMETER FILE OPTIONS:**
@@ -241,7 +241,7 @@ List of currently available options
 
  - **SOFTWARE USED:**
 
-   PLINK v1.9 (Chang et al., 2015)
+   PLINK v1.9 (Chang et al., 2015);
    Beagle v.4 (Browning and Browning, 2009)
 
  - **PARAMETER FILE OPTIONS:**
@@ -270,7 +270,7 @@ List of currently available options
 
  - **SOFTWARE USED:**
 
-  PLINK v1.9 (Chang et al., 2015)
+  PLINK v1.9 (Chang et al., 2015);
   FImpute (Sargolzaei et al., 2014)
 
  - **PARAMETER FILE OPTIONS:**
@@ -306,8 +306,8 @@ List of currently available options
 
  - **SOFTWARE USED:**
 
-  PLINK v1.9 (Chang et al., 2015)
-  Beagle v.4 (Browning and Browning, 2009)
+  PLINK v1.9 (Chang et al., 2015); 
+  Beagle v.4 (Browning and Browning, 2009); 
   Own code
 
  - **PARAMETER FILE OPTIONS:**
@@ -338,7 +338,7 @@ List of currently available options
 
  - **SOFTWARE USED:**
 
-   PLINK v1.9 (Chang et al., 2015)
+   PLINK v1.9 (Chang et al., 2015);
    Own code (Marras et al., 2015)
 
  - **PARAMETER FILE OPTIONS:**
@@ -381,7 +381,7 @@ List of currently available options
 
  - **SOFTWARE USED:**
 
-   PLINK v1.9 (Chang et al., 2015)
+   PLINK v1.9 (Chang et al., 2015);
    Own code (Marras et al., 2015)
 
  - **PARAMETER FILE OPTIONS:**
@@ -418,8 +418,8 @@ List of currently available options
 
  - **SOFTWARE USED:**
 
-  PLINK v1.9 (Chang et al., 2015)
-  Admixture (Alexander and Lange, 2011)
+  PLINK v1.9 (Chang et al., 2015); 
+  Admixture (Alexander and Lange, 2011); 
   R (with ggplot2 package installed)
 
  - **PARAMETER FILE OPTIONS:**
